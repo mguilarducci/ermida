@@ -50,7 +50,7 @@ gem "vite_rails"
 # platforms would otherwise fall back silently to an old Bun (0.3.0 / Bun 1.3.8).
 # Ceiling: 0.5.1 calls Rake.load_rakefile whenever Rake is defined, but Rails defines
 # Rake partially, so every boot outside rake crashes. Lift it once that is fixed.
-gem "bundlebun", ">= 0.5", "< 0.5.1"
+gem "bundlebun", ">= 0.5", "< 0.5.3"
 # Serves assets of engines that ship their own (mission_control-jobs requires it even with Vite)
 gem "propshaft"
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
@@ -61,10 +61,10 @@ gem "turbo-rails"
 # ==============================================================================
 
 # UI components [https://viewcomponent.org]
-gem "view_component", "~> 4.22"
+gem "view_component", "~> 4.25"
 gem "view_component-contrib", "~> 0.2.5"
 # HTML-aware ERB: validation and debug tools for views (0.x; reactive APIs are experimental)
-gem "reactionview", "~> 0.6.0"
+gem "reactionview", "~> 0.6.1"
 # HTML+ERB parser: engine behind reactionview, also `herb analyze` [https://github.com/marcoroth/herb]
 gem "herb", "~> 0.11.1", require: false
 
@@ -73,7 +73,7 @@ gem "herb", "~> 0.11.1", require: false
 # ==============================================================================
 
 # Type casting for store_accessor/JSONB attributes
-gem "store_attribute", "~> 2.2"
+gem "store_attribute", "~> 2.3"
 # PostgreSQL full-text search
 gem "pg_search", "~> 2.4"
 # Server-side cursors to iterate over large result sets
@@ -95,7 +95,7 @@ gem "database_validations", "~> 2.1"
 # Human-readable slugs in URLs [https://github.com/norman/friendly_id]
 gem "friendly_id", "~> 5.7"
 # Scopes models that belong to an account to the account in the URL [https://github.com/ErwinM/acts_as_tenant]
-gem "acts_as_tenant", "~> 2.2"
+gem "acts_as_tenant", "~> 2.3"
 
 # ==============================================================================
 # Database operations
@@ -185,7 +185,7 @@ group :development, :test do
   # Ruby style and lint (Standard)
   eval_gemfile "gemfiles/rubocop.gemfile"
   # Layer boundaries as static checks (Archspec.rb) [https://archspecrb.dev]
-  gem "archspec", "~> 1.2", require: false
+  gem "archspec", "~> 1.3", require: false
 end
 
 group :development do
